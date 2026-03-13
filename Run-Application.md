@@ -20,3 +20,14 @@ Run command `mvn jib:dockerBuild` so it will builds docker image locally docker 
 
 
 Run Application Using Docker. Go to project directory and run command `docker compose up`
+
+Try to access the API using the docker with below url;
+GET: `curl --location 'http://localhost:8081/api/laptops`
+
+POST: `curl --location 'http://localhost:8081/api/laptops' \
+--header 'Content-Type: application/json' \
+--data '{
+    "modelNo": "Thinkpad16",
+    "processor": "I5",
+    "maxRam": "32 GB"
+}'`
