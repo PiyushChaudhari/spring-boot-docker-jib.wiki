@@ -32,3 +32,14 @@ POST: `curl --location 'http://localhost:8081/api/laptops' \
     "processor": "I5",
     "maxRam": "32 GB"
 }'`
+
+
+Run Application Using kubernet. Go to project directory.
+
+First you have to load your docker image into minikube with command `minikube image load piyu181203/spring-boot-docker-jib:0.0.1-SNAPSHOT`
+
+Please run command `kubectl apply -f k8s-manifests.yaml` so it will be configure and load all kubernet component.
+
+
+
+
