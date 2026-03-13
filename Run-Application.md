@@ -41,5 +41,19 @@ First you have to load your docker image into minikube with command `minikube im
 Please run command `kubectl apply -f k8s-manifests.yaml` so it will be configure and load all kubernet component.
 
 
+Try to access the API using the docker with service url with command as below `minikube service spring-boot-docker-jib -n laptop-app --url`
 
+`piyush-chaudhari@thinkpad-e16:~/Downloads/spring-boot-docker-jib$ minikube service spring-boot-docker-jib -n laptop-app --url`
+`http://192.168.49.2:30081`
+
+
+GET: `curl --location 'http://192.168.49.2:30081/api/laptops`
+
+POST: `curl --location 'http://192.168.49.2:30081/api/laptops' \
+--header 'Content-Type: application/json' \
+--data '{
+    "modelNo": "Thinkpad16",
+    "processor": "I5",
+    "maxRam": "32 GB"
+}'`
 
