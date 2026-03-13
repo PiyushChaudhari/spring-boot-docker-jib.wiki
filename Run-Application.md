@@ -12,8 +12,11 @@ Set your docker hub repository details on pom.xml as below.
 
 <img width="1194" height="828" alt="Screenshot from 2026-03-13 16-23-25" src="https://github.com/user-attachments/assets/14297840-ddb6-41fe-bfd8-f46a672a5077" />
 
+
 Run command `mvn jib:build` so it will builds AND pushes docker image directly to docker hub registry and docker running is not require.
 
+
 Run command `mvn jib:dockerBuild` so it will builds docker image locally docker running is require for this command.
+
 
 Run Application Using Docker. Go to project directory and run command `docker compose up`
